@@ -122,6 +122,12 @@ Markdown should live in the path: `public/static/data/markdown`.
 
 Mass, in kilograms, of the orbital. **Required.**
 
+### `centralMass`
+
+`Number`
+
+Mass, in kilograms, of the body that this orbital is orbiting. For planets, this value should be the mass of the Sun ( 1.9891e+30 kilograms). **Required.**
+
 ### `axialTilt`
 
 `Number`
