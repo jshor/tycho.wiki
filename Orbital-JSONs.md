@@ -22,9 +22,26 @@ An orbital is an object that orbits something (e.g., planet, satellite, comet, e
 
 ![Orbital Mechanics](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Angular_Parameters_of_Elliptical_Orbit.png/1024px-Angular_Parameters_of_Elliptical_Orbit.png)
 
+* *`A`* – Minor, orbiting body
+* *`B`* – Major body being orbited by A
+* *`C`* – Reference plane, e.g. the ecliptic
+* *`D`* – Orbital plane of A
+* *`E`* – Descending node
+* *`F`* – Periapsis
+* *`G`* – Ascending node
+* *`H`* – Apoapsis
+* *`i`* – Inclination
+* *`J`* – Reference direction; for orbits in or near the ecliptic, usually the vernal point
+* `Ω` – Longitude of the ascending node
+* `ω` – Argument of the periapsis
+
 ## Orbital Path Reference
 
 ![Orbital Path Reference](https://www.math.ksu.edu/math240/book/capstone/orbitimg.jpg)
+
+* *`a`* – Semimajor axis
+* *`b`* – Semiminor axis
+* *`f`* – Focus of the ellipse
 
 ## Directory structure
 
