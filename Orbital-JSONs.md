@@ -106,7 +106,7 @@ Radius of the orbital, in kilometers. **Required**
 
 `Number`
 
-[Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time) of the orbital, in sidereal days. Presumed [synchronized](https://en.wikipedia.org/wiki/Tidal_locking) if none specified. 
+[Sidereal time](https://en.wikipedia.org/wiki/Sidereal_time) of the orbital, in sidereal days. Presumed [synchronous](https://en.wikipedia.org/wiki/Tidal_locking) if none specified. 
 
 ### `markdown`
 
