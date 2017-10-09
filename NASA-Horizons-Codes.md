@@ -1,16 +1,16 @@
 ```
 ID#      Name               
--------  ---------------    
-      0  Solar System Ba    
-      1  Mercury Barycen    
-      2  Venus Barycente    
-      3  Earth-Moon Bary    
+-------  -----------------------   
+      0  Solar System Barycenter    
+      1  Mercury Barycenter    
+      2  Venus Barycenter    
+      3  Earth-Moon Barycenter    
       4  Mars Barycenter    
-      5  Jupiter Barycen    
-      6  Saturn Barycent    
-      7  Uranus Barycent    
-      8  Neptune Barycen    
-      9  Pluto Barycente    
+      5  Jupiter Barycenter    
+      6  Saturn Barycenter    
+      7  Uranus Barycenter    
+      8  Neptune Barycenter    
+      9  Pluto Barycenter  
      10  Sun                
     199  Mercury            
     299  Venus              
@@ -178,159 +178,149 @@ ID#      Name
     904  Kerberos               
     905  Styx                   
     999  Pluto                  
-     -2  Mariner 2 (spac        
-     -3  Mars Orbiter Mi        
-     -5  Planet-C (space        
-     -6  Pioneer 6 (spac        
-    -12  LADEE (spacecra        
-    -18  LCROSS (spacecr        
-    -20  Pioneer 8 (spac        
-    -21  SOHO (spacecraf        
-    -23  Pioneer 10 (spa        
-    -24  Pioneer 11 (spa        
+     -2  Mariner 2 
+     -3  Mars Orbiter Mission        
+     -5  Planet-C 
+     -6  Pioneer 6 
+    -12  LADEE 
+    -18  LCROSS 
+    -20  Pioneer 8 
+    -21  SOHO 
+    -23  Pioneer 10 
+    -24  Pioneer 11 
     -25  Lunar Prospecto        
     -29  Stardust (bus)         
  -29900  Stardust (SRC)         
-    -30  Deep Space 1 (s        
-    -31  Voyager 1 (spac        
-    -32  Voyager 2 (spac        
-    -37  Hayabusa 2 (spa        
-    -39  Ouna (spacecraf        
-    -40  Clementine (spa        
-    -41  Mars Express (s        
-    -47  Genesis (bus) (        
-    -48  Hubble Space Te        
- -47900  Genesis (SRC) (        
-    -53  Mars Odyssey (s        
-    -55  Ulysses (spacec        
-    -61  Juno (spacecraf        
-    -64  OSIRIS-REx (spa        
+    -30  Deep Space 1 
+    -31  Voyager 1 
+    -32  Voyager 2 
+    -37  Hayabusa 2 
+    -39  Ouna 
+    -40  Clementine 
+    -41  Mars Express 
+    -47  Genesis (bus) 
+    -48  Hubble Space Telescope        
+ -47900  Genesis (SRC) 
+    -53  Mars Odyssey 
+    -55  Ulysses 
+    -61  Juno 
+    -64  OSIRIS-REx 
     -70  Deep Impact IMP        
     -74  Mars Reconnaiss        
     -76  Mars Science La        
  -74900  MRO Centaur Sta        
-    -77  Galileo (spacec        
-    -78  DSCOVR (spacecr        
-    -79  Spitzer Space T        
-    -82  Cassini (spacec        
-    -84  Phoenix (spacec        
-    -85  LRO (spacecraft        
+    -77  Galileo 
+    -78  DSCOVR 
+    -79  Spitzer Space Telescope        
+    -82  Cassini 
+    -84  Phoenix 
+    -85  LRO 
     -86  CH1                    
-    -93  NEAR (spacecraf        
-    -98  New Horizons (s        
-   -111  ICE (spacecraft        
-   -130  Hayabusa (space             
+    -93  NEAR 
+    -98  New Horizons 
+   -111  ICE 
+   -130  Hayabusa 
    -140  Deep Impact Fly             
-   -143  ExoMars TGO (sp             
+   -143  ExoMars TGO 
    -150  Cassini Huygens             
-   -151  Chandra Observa             
-   -163  WISE (spacecraf             
-   -165  WMAP (spacecraf             
-   -170  James Webb Spac             
+   -151  Chandra Observatory             
+   -163  WISE 
+   -165  WMAP 
+   -170  James Webb Spacecraft             
    -176  GRAIL-SS Second             
-   -177  GRAIL-A (spacec             
-   -178  Nozomi (spacecr             
-   -181  GRAIL-B (spacec             
-   -192  THEMIS-B (space             
-   -193  THEMIS-C (space             
-   -198  INTEGRAL (space             
-   -202  MAVEN (spacecra             
-   -203  Dawn (spacecraf             
-   -204  CONTOUR-A (SPAC             
-   -205  CONTOUR-B (SPAC             
-   -206  CONTOUR-C (SPAC             
-   -226  Rosetta (spacec             
-   -227  Kepler (spacecr             
-   -234  STEREO-A (space             
-   -235  STEREO-B (space             
--234900  STEREO Third St             
-   -236  MESSENGER (spac             
-   -248  Venus Express (             
-   -253  Opportunity (sp             
-   -254  Spirit (spacecr             
-   -344  Galileo Probe (             
+   -177  GRAIL-A 
+   -178  Nozomi 
+   -181  GRAIL-B 
+   -192  THEMIS-B 
+   -193  THEMIS-C 
+   -198  INTEGRAL 
+   -202  MAVEN 
+   -203  Dawn 
+   -204  CONTOUR-A 
+   -205  CONTOUR-B 
+   -206  CONTOUR-C 
+   -226  Rosetta 
+   -227  Kepler 
+   -234  STEREO-A 
+   -235  STEREO-B 
+-234900  STEREO Third Station            
+   -236  MESSENGER 
+   -248  Venus Express 
+   -253  Opportunity 
+   -254  Spirit 
+   -344  Galileo Probe 
    -486  Herschel Space              
-   -489  Planck Space Ob             
+   -489  Planck Space Observer             
    -557  Spektr-R Observ             
-   -610  Juno Centaur St             
+   -610  Juno Centaur Station             
    -640  Infrared Space              
-   -760  MSL Centaur Sta             
+   -760  MSL Centaur Station            
    -997  NEOCP 6Q0B44E               
    -998  NEOCP J002E3                
- -23230  ETS-6 (spacecra             
+ -23230  ETS-6 
 -399050  2015 PDC                    
 -399080  Apollo 8 S-IVB              
 -399090  Apollo 9 S-IVB              
 -399100  Apollo 10 S-IVB             
--399101  Apollo 10 LM (s             
+-399101  Apollo 10 LM 
 -399110  Apollo 11 S-IVB             
 -399120  Apollo 12 S-IVB             
--108366  GOES-1 (spacecr             
--108820  LAGEOS-1 (space             
--111353  FLTSATCOM 2 (sp             
--112065  SBS-1 (spacecra             
--112472  GOES-5 (spacecr             
--113631  SATCOM-C5 (spac             
--114050  GOES-6 (spacecr             
--116908  AJISAI (spacecr             
--119548  TDRS-3 (spacecr             
--120452  NAVSTAR-18 (spa             
--122195  LAGEOS-2 (space             
--122911  Solidaridad-1 (             
--122927  Telstar-401 (sp             
--123051  GOES-8 (spacecr             
--123553  AMSC-1 (spacecr             
--123846  MSAT-1 (spacecr             
--123754  Echostar-1 (spa             
--124313  Echostar-2 (spa             
--125126  HGS-1 (spacecra
--125544  International S   
--125989  XMM-Newton (spa   
--126402  Echostar-6 (spa   
--126407  NAVSTAR-48 (spa   
--126639  AMC-8 (spacecra   
--127783  GALEX (spacecra   
--128485  Swift Observato   
--128868  Anik-F1R (space   
--128884  Galaxy-15 (spac   
--129494  DirecTV-9S (spa   
--129520  XM-4 (spacecraf   
--133207  Echostar-11 (sp   
--113269  WESTAR-5 (space   
+-108366  GOES-1 
+-108820  LAGEOS-1 
+-111353  FLTSATCOM 2 
+-112065  SBS-1 
+-112472  GOES-5 
+-113631  SATCOM-C5 
+-114050  GOES-6 
+-116908  AJISAI 
+-119548  TDRS-3 
+-120452  NAVSTAR-18 
+-122195  LAGEOS-2 
+-122911  Solidaridad-1 
+-122927  Telstar-401 
+-123051  GOES-8 
+-123553  AMSC-1 
+-123846  MSAT-1 
+-123754  Echostar-1 
+-124313  Echostar-2 
+-125126  HGS-1 
+-125544  International Space Station   
+-125989  XMM-Newton 
+-126402  Echostar-6 
+-126407  NAVSTAR-48 
+-126639  AMC-8 
+-127783  GALEX 
+-128485  Swift Observatory   
+-128868  Anik-F1R 
+-128884  Galaxy-15 
+-129494  DirecTV-9S 
+-129520  XM-4 
+-133207  Echostar-11 
+-113269  WESTAR-5 
 -134381  Kepler Booster    
--135491  GOES-14 (spacec   
--136134                    
+-135491  GOES-14         
 -136395  Solar Dynamics    
--136499  Echostar-14 (sp   
--137218  SKYTERRA-1 (spa   
--137820  Tiangong-1 (spa   
--138250  BEIDOU-M3 (spac   
--138358  NuSTAR (spacecr   
--138551  Echostar-17 (sp   
--138833  NAVSTAR-67 (spa   
--139166  NAVSTAR-68 (spa   
--139479  Gaia (spacecraf   
--140663  DirecTV-15 (spa   
+-136499  Echostar-14 
+-137218  SKYTERRA-1 
+-137820  Tiangong-1 
+-138250  BEIDOU-M3 
+-138358  NuSTAR 
+-138551  Echostar-17 
+-138833  NAVSTAR-67 
+-139166  NAVSTAR-68 
+-139479  Gaia 
+-140663  DirecTV-15 
 -141043  LISA Pathfinder   
 -999742  LISA Pathfinder   
  999787  WT1190F           
 -937001  2017 PDC          
--937002  2017 PDCa         
-1000012                    
-1000041  Hartley 2         
-1000093                    
-1000107                    
+-937002  2017 PDCa      
+1000041  Hartley 2          
 1003228  Siding Spring     
 9037734  ISON_NG1          
-9037735  ISON_NG2          
-2000001                    
-2000004                    
-2000433                    
-2006489  Golevka           
-2101955                    
-2002867                    
-3430291  2008 TC3          
-3713011                    
-9901490  9O0DC57 (spacec   
-9901885  9U01FF6 (spacec   
+9037735  ISON_NG2             
+2006489  Golevka             
+3430291  2008 TC3           
+9901490  9O0DC57 
+9901885  9U01FF6 
 ```
